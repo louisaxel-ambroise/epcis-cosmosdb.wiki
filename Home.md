@@ -69,6 +69,7 @@ The EPCIS events will be stored in CosmosDB using JSON format.
       "DateValue": null
     }
   ]
+}
 ```
 
 *TODO: complete the example with all possible fields.*
